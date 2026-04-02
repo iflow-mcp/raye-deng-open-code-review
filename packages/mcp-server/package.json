@@ -1,11 +1,11 @@
 {
-  "name": "@opencodereview/mcp-server",
+  "name": "@iflow-mcp/raye-deng-mcp-server",
   "version": "1.0.2",
   "description": "MCP Server for Open Code Review - AI code quality gate for Claude Desktop, Cursor, Windsurf, VS Code Copilot",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
-    "ocr-mcp": "dist/index.js"
+    "iflow-mcp_raye-deng-mcp-server": "dist/index.js"
   },
   "files": [
     "dist",
@@ -41,7 +41,7 @@
   "homepage": "https://codes.evallab.ai",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
-    "@opencodereview/core": "workspace:*",
+    "@opencodereview/core": "^2.1.3",
     "zod": "^3.24.0"
   },
   "devDependencies": {
